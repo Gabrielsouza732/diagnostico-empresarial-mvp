@@ -1,0 +1,26 @@
+﻿block,text,sort_order
+Perfil da empresa,Há quantos anos a empresa está em operação?,1
+Perfil da empresa,"Qual é o porte da empresa (MEI, ME, EPP)?",2
+Perfil da empresa,Qual o regime tributário atual?,3
+Gestão financeira,A empresa possui restrições financeiras no Cnpj ou no CPF dos sócios,1
+Gestão financeira,No historico da empresa existem renegociação de dividas no CNPJ?,2
+Gestão financeira,Qual foi o faturamento da empresa comparado ao ano anterior,3
+Gestão financeira,A empresa mantém fluxo de caixa projetado/DRE mensalmente?,4
+Gestão financeira,Qual o percentual da receita comprometida com dívidas atualmente?,5
+Gestão financeira,Possui capital de giro suficiente para manter operações por quantos meses sem receita?,6
+Gestão financeira,A declaração anual de rendimentos da sua empresa é ,7
+Histórico de crédito,A empresa possui histórico de atrasos em financiamentos anteriores?,1
+Histórico de crédito,Já acessou linhas de crédito nos últimos 24 meses?,2
+Garantias e ativos,Qual a principal modalidade de pagamento a empresa tem recebido ,1
+Garantias e ativos,A empresa possui bens que podem ser oferecidos como garantia?,2
+Garantias e ativos,Há alienações ou restrições sobre esses ativos?,3
+Garantias e ativos,Quais as garantias a oferecer,4
+Mercado e clientes,Qual o percentual da receita proveniente dos três maiores clientes?,1
+Mercado e clientes,Há contratos de fornecimento formalizados com clientes-chave?,2
+Gestão e inovação,"A empresa possui certificações de qualidade (ex.: ISO, BPF)?",1
+Gestão e inovação,Possui CRM ou ERP,2
+Indicadores do setor – Indústria,Qual a taxa média de utilização da capacidade produtiva?,1
+Indicadores do setor – Indústria,O parque fabril da empresa tem quantos anos em média?,2
+Indicadores do setor – Indústria,A empresa possui plano de manutenção preventiva estruturado?,3
+Indicadores do setor – Indústria,Qual o giro médio Mensal do estoque de matéria-prima?,4
+Indicadores do setor – Indústria,Qual a taxa de perdas ou refugos no processo produtivo?,5

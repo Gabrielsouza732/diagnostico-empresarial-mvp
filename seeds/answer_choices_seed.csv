@@ -1,0 +1,68 @@
+﻿question_text,answer_text,score,action_recommendation,sort_order
+Há quantos anos a empresa está em operação?,Menor que 1 ano,0.0,,1
+Há quantos anos a empresa está em operação?,Maior que 1 ano,1.0,,2
+A empresa possui restrições financeiras no Cnpj ou no CPF dos sócios,sim,0.0,Procure os credores e renegocie as suas dividas,1
+A empresa possui restrições financeiras no Cnpj ou no CPF dos sócios,Não,1.0,,2
+No historico da empresa existem renegociação de dividas no CNPJ?,sim,0.0,,1
+No historico da empresa existem renegociação de dividas no CNPJ?,Não,1.0,,2
+Qual foi o faturamento da empresa comparado ao ano anterior,Acima de 10%,2.0,,1
+Qual foi o faturamento da empresa comparado ao ano anterior,Abaixo de 10%,1.0,1 - Procure Abrir novos canais de venda  2 - Reveja  Gestão do seu negócio analisando gargalos.,2
+Qual foi o faturamento da empresa comparado ao ano anterior,Permaneceu igual,0.0,1 - Procure Abrir novos canais de venda  2 - Reveja  Gestão do seu negócio analisando gargalos.,3
+A empresa mantém fluxo de caixa projetado/DRE mensalmente?,sim,1.0,,1
+A empresa mantém fluxo de caixa projetado/DRE mensalmente?,Não,0.0,"é Orientado a providenciar a utilização de controles financeiros Como Fluxo de caixa projetoado, DRE e Fluxo diario de caixa.",2
+Qual o percentual da receita comprometida com dívidas atualmente?,0 a 10%,2.0,,1
+Qual o percentual da receita comprometida com dívidas atualmente?,11% a 20%,1.0,Cuidado com o alto endividamento que comprometa a sua empresa,2
+Qual o percentual da receita comprometida com dívidas atualmente?,20% a 30%,0.0,é indicado Reduzir o seu endividamento,3
+Possui capital de giro suficiente para manter operações por quantos meses sem receita?,até 2 meses,2.0,Para segurança da empres é indicado se manter uma reserva de caixa para imprevistos,1
+Possui capital de giro suficiente para manter operações por quantos meses sem receita?,até 6 meses,1.0,,2
+Possui capital de giro suficiente para manter operações por quantos meses sem receita?,até 1 ano,0.0,,3
+A declaração anual de rendimentos da sua empresa é ,Total,1.0,,1
+A declaração anual de rendimentos da sua empresa é ,Parcial,0.0,verifique se a sua empresa é viavel com declaração total.,2
+A empresa possui histórico de atrasos em financiamentos anteriores?,sim,0.0,,1
+A empresa possui histórico de atrasos em financiamentos anteriores?,Não,1.0,,2
+Já acessou linhas de crédito nos últimos 24 meses?,sim,0.0,,1
+Já acessou linhas de crédito nos últimos 24 meses?,Não,0.0,,2
+Qual a principal modalidade de pagamento a empresa tem recebido ,Pix,0.0,,1
+Qual a principal modalidade de pagamento a empresa tem recebido ,Dinheiro,0.0,,2
+Qual a principal modalidade de pagamento a empresa tem recebido ,Cartão,0.0,,3
+Qual a principal modalidade de pagamento a empresa tem recebido ,Boleto,0.0,,4
+Qual a principal modalidade de pagamento a empresa tem recebido ,Cheque,0.0,,5
+A empresa possui bens que podem ser oferecidos como garantia?,sim,1.0,,1
+A empresa possui bens que podem ser oferecidos como garantia?,Não,0.0,,2
+Há alienações ou restrições sobre esses ativos?,sim,0.0,,1
+Há alienações ou restrições sobre esses ativos?,Não,1.0,,2
+Quais as garantias a oferecer,Aval e fiança,0.0,,1
+Quais as garantias a oferecer,Imóvel,0.0,,2
+Quais as garantias a oferecer,Veículo,0.0,,3
+Quais as garantias a oferecer,Cartão de Crédito/ cobrança bancária,0.0,,4
+Qual o percentual da receita proveniente dos três maiores clientes?,0 a 20%,1.0,,1
+Qual o percentual da receita proveniente dos três maiores clientes?,21 a 40%,2.0,,2
+Qual o percentual da receita proveniente dos três maiores clientes?,41% a 60%,0.0,A concentração de faturamento em poucos clientes aumenta muito o risco da empresa.,3
+Qual o percentual da receita proveniente dos três maiores clientes?,61% a 80%,0.0,A concentração de faturamento em poucos clientes aumenta muito o risco da empresa.,4
+Qual o percentual da receita proveniente dos três maiores clientes?,81% a 100%,0.0,A concentração de faturamento em poucos clientes aumenta muito o risco da empresa.,5
+Há contratos de fornecimento formalizados com clientes-chave?,sim,1.0,,1
+Há contratos de fornecimento formalizados com clientes-chave?,Não,0.0,Recomendavel que se estabeleça relacões comercias com contrato para a sua maior segurança,2
+"A empresa possui certificações de qualidade (ex.: ISO, BPF)?",sim,1.0,,1
+"A empresa possui certificações de qualidade (ex.: ISO, BPF)?",Não,0.0,Certifidações de qualidade podem gerar mais valor para a empresa,2
+Possui CRM ou ERP,sim,1.0,,1
+Possui CRM ou ERP,Não,0.0,A digitalização da empresa da subsídios para tomada d e decisão,2
+Qual a taxa média de utilização da capacidade produtiva?,0 a 20%,0.0,Baixa utilização da capacidade produtuva podem gerar problemas na margem de contribuição da empresa,1
+Qual a taxa média de utilização da capacidade produtiva?,21 a 40%,0.0,Baixa utilização da capacidade produtuva podem gerar problemas na margem de contribuição da empresa,2
+Qual a taxa média de utilização da capacidade produtiva?,41% a 60%,0.0,Baixa utilização da capacidade produtuva podem gerar problemas na margem de contribuição da empresa,3
+Qual a taxa média de utilização da capacidade produtiva?,61% a 80%,0.0,,4
+Qual a taxa média de utilização da capacidade produtiva?,81% a 100%,0.0,,5
+O parque fabril da empresa tem quantos anos em média?,0 a 3 anos,3.0,,1
+O parque fabril da empresa tem quantos anos em média?,3 a 6 anos,2.0,,2
+O parque fabril da empresa tem quantos anos em média?,6 a 9 anos,1.0,Mantenha a sua planta fabril atualizada,3
+O parque fabril da empresa tem quantos anos em média?,Mais que 9 anos,0.0,Mantenha a sua planta fabril atualizada,4
+A empresa possui plano de manutenção preventiva estruturado?,sim,1.0,,1
+A empresa possui plano de manutenção preventiva estruturado?,Não,0.0,é importante ter um plano de manutenção preventiva para não parar a planta fabril,2
+Qual o giro médio Mensal do estoque de matéria-prima?,1 a 2,0.0,,1
+Qual o giro médio Mensal do estoque de matéria-prima?,2 a 3,1.0,,2
+Qual o giro médio Mensal do estoque de matéria-prima?,3 a 4,2.0,,3
+Qual o giro médio Mensal do estoque de matéria-prima?,mais que 4,0.0,,4
+Qual a taxa de perdas ou refugos no processo produtivo?,0 a 5%,1.0,,1
+Qual a taxa de perdas ou refugos no processo produtivo?,5 a 10%,0.0,Busque manter o desperdício menor que 5%,2
+Qual a taxa de perdas ou refugos no processo produtivo?,10% a 20%,0.0,Busque manter o desperdício menor que 5%,3
+Qual a taxa de perdas ou refugos no processo produtivo?,20% a 30%,0.0,Busque manter o desperdício menor que 5%,4
+Qual a taxa de perdas ou refugos no processo produtivo?,Mais que 30%,0.0,Busque manter o desperdício menor que 5%,5

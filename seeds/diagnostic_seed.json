@@ -1,0 +1,577 @@
+[
+  {
+    "block": "Perfil da empresa",
+    "text": "Há quantos anos a empresa está em operação?",
+    "sort_order": 1,
+    "choices": [
+      {
+        "answer_text": "Menor que 1 ano",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Maior que 1 ano",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Perfil da empresa",
+    "text": "Qual é o porte da empresa (MEI, ME, EPP)?",
+    "sort_order": 2,
+    "choices": []
+  },
+  {
+    "block": "Perfil da empresa",
+    "text": "Qual o regime tributário atual?",
+    "sort_order": 3,
+    "choices": []
+  },
+  {
+    "block": "Gestão financeira",
+    "text": "A empresa possui restrições financeiras no Cnpj ou no CPF dos sócios",
+    "sort_order": 1,
+    "choices": [
+      {
+        "answer_text": "sim",
+        "score": 0.0,
+        "action_recommendation": "Procure os credores e renegocie as suas dividas",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Não",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Gestão financeira",
+    "text": "No historico da empresa existem renegociação de dividas no CNPJ?",
+    "sort_order": 2,
+    "choices": [
+      {
+        "answer_text": "sim",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Não",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Gestão financeira",
+    "text": "Qual foi o faturamento da empresa comparado ao ano anterior",
+    "sort_order": 3,
+    "choices": [
+      {
+        "answer_text": "Acima de 10%",
+        "score": 2.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Abaixo de 10%",
+        "score": 1.0,
+        "action_recommendation": "1 - Procure Abrir novos canais de venda  2 - Reveja  Gestão do seu negócio analisando gargalos.",
+        "sort_order": 2
+      },
+      {
+        "answer_text": "Permaneceu igual",
+        "score": 0.0,
+        "action_recommendation": "1 - Procure Abrir novos canais de venda  2 - Reveja  Gestão do seu negócio analisando gargalos.",
+        "sort_order": 3
+      }
+    ]
+  },
+  {
+    "block": "Gestão financeira",
+    "text": "A empresa mantém fluxo de caixa projetado/DRE mensalmente?",
+    "sort_order": 4,
+    "choices": [
+      {
+        "answer_text": "sim",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Não",
+        "score": 0.0,
+        "action_recommendation": "é Orientado a providenciar a utilização de controles financeiros Como Fluxo de caixa projetoado, DRE e Fluxo diario de caixa.",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Gestão financeira",
+    "text": "Qual o percentual da receita comprometida com dívidas atualmente?",
+    "sort_order": 5,
+    "choices": [
+      {
+        "answer_text": "0 a 10%",
+        "score": 2.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "11% a 20%",
+        "score": 1.0,
+        "action_recommendation": "Cuidado com o alto endividamento que comprometa a sua empresa",
+        "sort_order": 2
+      },
+      {
+        "answer_text": "20% a 30%",
+        "score": 0.0,
+        "action_recommendation": "é indicado Reduzir o seu endividamento",
+        "sort_order": 3
+      }
+    ]
+  },
+  {
+    "block": "Gestão financeira",
+    "text": "Possui capital de giro suficiente para manter operações por quantos meses sem receita?",
+    "sort_order": 6,
+    "choices": [
+      {
+        "answer_text": "até 2 meses",
+        "score": 2.0,
+        "action_recommendation": "Para segurança da empres é indicado se manter uma reserva de caixa para imprevistos",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "até 6 meses",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      },
+      {
+        "answer_text": "até 1 ano",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 3
+      }
+    ]
+  },
+  {
+    "block": "Gestão financeira",
+    "text": "A declaração anual de rendimentos da sua empresa é ",
+    "sort_order": 7,
+    "choices": [
+      {
+        "answer_text": "Total",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Parcial",
+        "score": 0.0,
+        "action_recommendation": "verifique se a sua empresa é viavel com declaração total.",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Histórico de crédito",
+    "text": "A empresa possui histórico de atrasos em financiamentos anteriores?",
+    "sort_order": 1,
+    "choices": [
+      {
+        "answer_text": "sim",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Não",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Histórico de crédito",
+    "text": "Já acessou linhas de crédito nos últimos 24 meses?",
+    "sort_order": 2,
+    "choices": [
+      {
+        "answer_text": "sim",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Não",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Garantias e ativos",
+    "text": "Qual a principal modalidade de pagamento a empresa tem recebido ",
+    "sort_order": 1,
+    "choices": [
+      {
+        "answer_text": "Pix",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Dinheiro",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      },
+      {
+        "answer_text": "Cartão",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 3
+      },
+      {
+        "answer_text": "Boleto",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 4
+      },
+      {
+        "answer_text": "Cheque",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 5
+      }
+    ]
+  },
+  {
+    "block": "Garantias e ativos",
+    "text": "A empresa possui bens que podem ser oferecidos como garantia?",
+    "sort_order": 2,
+    "choices": [
+      {
+        "answer_text": "sim",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Não",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Garantias e ativos",
+    "text": "Há alienações ou restrições sobre esses ativos?",
+    "sort_order": 3,
+    "choices": [
+      {
+        "answer_text": "sim",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Não",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Garantias e ativos",
+    "text": "Quais as garantias a oferecer",
+    "sort_order": 4,
+    "choices": [
+      {
+        "answer_text": "Aval e fiança",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Imóvel",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      },
+      {
+        "answer_text": "Veículo",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 3
+      },
+      {
+        "answer_text": "Cartão de Crédito/ cobrança bancária",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 4
+      }
+    ]
+  },
+  {
+    "block": "Mercado e clientes",
+    "text": "Qual o percentual da receita proveniente dos três maiores clientes?",
+    "sort_order": 1,
+    "choices": [
+      {
+        "answer_text": "0 a 20%",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "21 a 40%",
+        "score": 2.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      },
+      {
+        "answer_text": "41% a 60%",
+        "score": 0.0,
+        "action_recommendation": "A concentração de faturamento em poucos clientes aumenta muito o risco da empresa.",
+        "sort_order": 3
+      },
+      {
+        "answer_text": "61% a 80%",
+        "score": 0.0,
+        "action_recommendation": "A concentração de faturamento em poucos clientes aumenta muito o risco da empresa.",
+        "sort_order": 4
+      },
+      {
+        "answer_text": "81% a 100%",
+        "score": 0.0,
+        "action_recommendation": "A concentração de faturamento em poucos clientes aumenta muito o risco da empresa.",
+        "sort_order": 5
+      }
+    ]
+  },
+  {
+    "block": "Mercado e clientes",
+    "text": "Há contratos de fornecimento formalizados com clientes-chave?",
+    "sort_order": 2,
+    "choices": [
+      {
+        "answer_text": "sim",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Não",
+        "score": 0.0,
+        "action_recommendation": "Recomendavel que se estabeleça relacões comercias com contrato para a sua maior segurança",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Gestão e inovação",
+    "text": "A empresa possui certificações de qualidade (ex.: ISO, BPF)?",
+    "sort_order": 1,
+    "choices": [
+      {
+        "answer_text": "sim",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Não",
+        "score": 0.0,
+        "action_recommendation": "Certifidações de qualidade podem gerar mais valor para a empresa",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Gestão e inovação",
+    "text": "Possui CRM ou ERP",
+    "sort_order": 2,
+    "choices": [
+      {
+        "answer_text": "sim",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Não",
+        "score": 0.0,
+        "action_recommendation": "A digitalização da empresa da subsídios para tomada d e decisão",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Indicadores do setor – Indústria",
+    "text": "Qual a taxa média de utilização da capacidade produtiva?",
+    "sort_order": 1,
+    "choices": [
+      {
+        "answer_text": "0 a 20%",
+        "score": 0.0,
+        "action_recommendation": "Baixa utilização da capacidade produtuva podem gerar problemas na margem de contribuição da empresa",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "21 a 40%",
+        "score": 0.0,
+        "action_recommendation": "Baixa utilização da capacidade produtuva podem gerar problemas na margem de contribuição da empresa",
+        "sort_order": 2
+      },
+      {
+        "answer_text": "41% a 60%",
+        "score": 0.0,
+        "action_recommendation": "Baixa utilização da capacidade produtuva podem gerar problemas na margem de contribuição da empresa",
+        "sort_order": 3
+      },
+      {
+        "answer_text": "61% a 80%",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 4
+      },
+      {
+        "answer_text": "81% a 100%",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 5
+      }
+    ]
+  },
+  {
+    "block": "Indicadores do setor – Indústria",
+    "text": "O parque fabril da empresa tem quantos anos em média?",
+    "sort_order": 2,
+    "choices": [
+      {
+        "answer_text": "0 a 3 anos",
+        "score": 3.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "3 a 6 anos",
+        "score": 2.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      },
+      {
+        "answer_text": "6 a 9 anos",
+        "score": 1.0,
+        "action_recommendation": "Mantenha a sua planta fabril atualizada",
+        "sort_order": 3
+      },
+      {
+        "answer_text": "Mais que 9 anos",
+        "score": 0.0,
+        "action_recommendation": "Mantenha a sua planta fabril atualizada",
+        "sort_order": 4
+      }
+    ]
+  },
+  {
+    "block": "Indicadores do setor – Indústria",
+    "text": "A empresa possui plano de manutenção preventiva estruturado?",
+    "sort_order": 3,
+    "choices": [
+      {
+        "answer_text": "sim",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "Não",
+        "score": 0.0,
+        "action_recommendation": "é importante ter um plano de manutenção preventiva para não parar a planta fabril",
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "block": "Indicadores do setor – Indústria",
+    "text": "Qual o giro médio Mensal do estoque de matéria-prima?",
+    "sort_order": 4,
+    "choices": [
+      {
+        "answer_text": "1 a 2",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "2 a 3",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 2
+      },
+      {
+        "answer_text": "3 a 4",
+        "score": 2.0,
+        "action_recommendation": "",
+        "sort_order": 3
+      },
+      {
+        "answer_text": "mais que 4",
+        "score": 0.0,
+        "action_recommendation": "",
+        "sort_order": 4
+      }
+    ]
+  },
+  {
+    "block": "Indicadores do setor – Indústria",
+    "text": "Qual a taxa de perdas ou refugos no processo produtivo?",
+    "sort_order": 5,
+    "choices": [
+      {
+        "answer_text": "0 a 5%",
+        "score": 1.0,
+        "action_recommendation": "",
+        "sort_order": 1
+      },
+      {
+        "answer_text": "5 a 10%",
+        "score": 0.0,
+        "action_recommendation": "Busque manter o desperdício menor que 5%",
+        "sort_order": 2
+      },
+      {
+        "answer_text": "10% a 20%",
+        "score": 0.0,
+        "action_recommendation": "Busque manter o desperdício menor que 5%",
+        "sort_order": 3
+      },
+      {
+        "answer_text": "20% a 30%",
+        "score": 0.0,
+        "action_recommendation": "Busque manter o desperdício menor que 5%",
+        "sort_order": 4
+      },
+      {
+        "answer_text": "Mais que 30%",
+        "score": 0.0,
+        "action_recommendation": "Busque manter o desperdício menor que 5%",
+        "sort_order": 5
+      }
+    ]
+  }
+]
